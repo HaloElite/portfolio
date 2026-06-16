@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Timo Krömer — Freelance Webentwickler Bad Kreuznach</title>
+    <meta name="description" content="Professionelle Unternehmenswebseiten und maßgeschneiderte Web-Applikationen. 8+ Jahre Erfahrung. Hamburg. Jetzt Projekt besprechen." />
+    <link rel="canonical" href="https://timokroemer.dev/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:url"         content="https://timokroemer.dev/" />
+    <meta property="og:title"       content="Timo Krömer — Freelance Webentwickler Hamburg" />
+    <meta property="og:description" content="Professionelle Unternehmenswebseiten und Web-Applikationen. Hamburg." />
+    <meta property="og:image"       content="https://timokroemer.dev/og-image.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <!-- Font preloads (self-hosted WOFF2) -->
+    <link rel="preload" as="font" type="font/woff2"
+          href="/assets/fonts/barlow-condensed-700.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2"
+          href="/assets/fonts/figtree-400.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2"
+          href="/assets/fonts/dm-mono-400.woff2" crossorigin />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/main.css" />
+
+    <!-- JSON-LD structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Timo Krömer",
+      "jobTitle": "Freelance Webentwickler",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hamburg",
+        "addressCountry": "DE"
+      },
+      "url": "https://timokroemer.dev",
+      "email": "hallo@timokroemer.dev",
+      "telephone": "+494012345678"
+    }
+    </script>
+  </head>
+
+  <body>
+    <!-- Skip link -->
+    <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+    <!-- SVG icon sprite (hidden) -->
+    <svg aria-hidden="true" focusable="false" style="display:none">
+      <defs>
+        <symbol id="icon-globe" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          <path d="M2 12h20"/>
+        </symbol>
+        <symbol id="icon-dashboard" viewBox="0 0 24 24">
+          <rect width="7" height="9" x="3" y="3" rx="1"/>
+          <rect width="7" height="5" x="14" y="3" rx="1"/>
+          <rect width="7" height="9" x="14" y="12" rx="1"/>
+          <rect width="7" height="5" x="3" y="16" rx="1"/>
+        </symbol>
+        <symbol id="icon-puzzle" viewBox="0 0 24 24">
+          <path d="M19.439 7.85c-.049.322.059.648.289.878l1.568 1.568c.47.47.706 1.087.706 1.704s-.235 1.233-.706 1.704l-1.611 1.611a.98.98 0 0 1-.837.276c-.47-.07-.802-.48-.968-.925a2.501 2.501 0 1 0-3.214 3.214c.446.166.855.497.925.968a.979.979 0 0 1-.276.837l-1.61 1.61a2.404 2.404 0 0 1-1.705.707 2.402 2.402 0 0 1-1.704-.706l-1.568-1.568a1.026 1.026 0 0 0-.877-.29c-.493.074-.84.504-1.02.968a2.5 2.5 0 1 1-3.237-3.237c.464-.18.894-.527.967-1.02a1.026 1.026 0 0 0-.289-.877l-1.568-1.568A2.402 2.402 0 0 1 1.998 12c0-.617.236-1.234.706-1.704L4.23 8.77c.24-.24.581-.353.917-.303.515.077.877.528 1.073 1.01a2.5 2.5 0 1 0 3.259-3.259c-.482-.196-.933-.558-1.01-1.073-.05-.336.062-.676.303-.917l1.525-1.525A2.402 2.402 0 0 1 12 1.998c.617 0 1.234.236 1.704.706l1.568 1.568c.23.23.556.338.877.29.493-.074.84-.504 1.02-.968a2.5 2.5 0 1 1 3.237 3.237c-.464.18-.894.527-.967 1.02z"/>
+        </symbol>
+        <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+          <line x1="7" y1="17" x2="17" y2="7"/>
+          <polyline points="7 7 17 7 17 17"/>
+        </symbol>
+        <symbol id="icon-send" viewBox="0 0 24 24">
+          <path d="m22 2-7 20-4-9-9-4Z"/>
+          <path d="M22 2 11 13"/>
+        </symbol>
+        <symbol id="icon-check-circle" viewBox="0 0 24 24">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+          <polyline points="22 4 12 14.01 9 11.01"/>
+        </symbol>
+        <symbol id="icon-github" viewBox="0 0 24 24">
+          <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+          <path d="M9 18c-4.51 2-5-2-7-2"/>
+        </symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+          <rect width="4" height="12" x="2" y="9"/>
+          <circle cx="4" cy="4" r="2"/>
+        </symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+          <rect width="20" height="16" x="2" y="4" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 24 24">
+          <line x1="4" y1="6" x2="20" y2="6"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="18" x2="20" y2="18"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <!-- HEADER / NAV -->
+    <header>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <div class="container nav__inner">
+
+          <a href="#" class="nav__logo">
+            <span class="nav__logo-badge" aria-hidden="true">TK</span>
+            <span class="nav__logo-name">Timo Krömer</span>
+          </a>
+
+          <!-- Desktop links -->
+          <ul class="nav__desktop">
+            <li><a href="#leistungen" class="nav__link">Leistungen</a></li>
+            <li><a href="#referenzen" class="nav__link">Referenzen</a></li>
+            <li><a href="#stack"      class="nav__link">Stack</a></li>
+            <li><a href="#ueber-mich" class="nav__link">Über mich</a></li>
+            <li><a href="#kontakt"    class="nav__cta">Projekt starten</a></li>
+          </ul>
+
+          <!-- Mobile menu (CSS-only disclosure) -->
+          <details class="nav__mobile">
+            <summary class="nav__hamburger" aria-label="Menü">
+              <svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+            </summary>
+            <div class="nav__mobile-panel">
+              <a href="#leistungen" class="nav__mobile-link">Leistungen</a>
+              <a href="#referenzen" class="nav__mobile-link">Referenzen</a>
+              <a href="#stack"      class="nav__mobile-link">Stack</a>
+              <a href="#ueber-mich" class="nav__mobile-link">Über mich</a>
+              <a href="#kontakt"    class="nav__mobile-cta">Projekt starten</a>
+            </div>
+          </details>
+
+        </div>
+      </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+      <!-- HERO -->
+      <section id="hero" aria-labelledby="hero-heading" class="hero">
+        <div class="hero__glow" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <!-- Badge -->
+            <div class="hero__badge" aria-label="Verfügbarkeitsstatus">
+              <span class="hero__pulse" aria-hidden="true"></span>
+              Verfügbar für neue Projekte · Hamburg
+            </div>
+
+            <!-- Headline -->
+            <h1 id="hero-heading" class="hero__headline">
+              Digitale<br />
+              Lösungen für<br />
+              <span class="hero__headline-accent">Ihr Unternehmen</span>
+            </h1>
+
+            <p class="hero__subtext">
+              Ich entwickle professionelle Unternehmenswebseiten und maßgeschneiderte
+              Online-Softwarelösungen — präzise, skalierbar und auf Ihre Geschäftsziele ausgerichtet.
+            </p>
+
+            <!-- CTAs -->
+            <div class="hero__ctas">
+              <a href="#kontakt"    class="btn btn--primary">Projekt besprechen</a>
+              <a href="#referenzen" class="btn btn--ghost">Referenzen ansehen</a>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <span class="hero__stat-value" aria-label="8+ Jahre Erfahrung">8+</span>
+                <span class="hero__stat-label" aria-hidden="true">Jahre Erfahrung</span>
+              </div>
+              <div class="hero__stat">
+                <span class="hero__stat-value" aria-label="42 Projekte umgesetzt">42</span>
+                <span class="hero__stat-label" aria-hidden="true">Projekte umgesetzt</span>
+              </div>
+              <div class="hero__stat">
+                <span class="hero__stat-value" aria-label="100% Kundenzufriedenheit">100%</span>
+                <span class="hero__stat-label" aria-hidden="true">Kundenzufriedenheit</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Terminal card (decorative, desktop only) -->
+          <div class="hero__terminal" aria-hidden="true">
+            <div class="hero__terminal-card">
+              <div class="hero__terminal-bar">
+                <span class="hero__dot hero__dot--red"></span>
+                <span class="hero__dot hero__dot--yellow"></span>
+                <span class="hero__dot hero__dot--green"></span>
+                <span class="hero__terminal-filename">~/projekt/konfiguration.ts</span>
+              </div>
+              <pre class="hero__terminal-code"><code><span class="tc-default">const projekt = {</span>
+  <span class="tc-muted">  typ: "Unternehmenswebseite",</span>
+  <span class="tc-muted">  stack: ["Next.js", "TypeScript"],</span>
+  <span class="tc-muted">  design: "custom",</span>
+  <span class="tc-muted">  cms: "headless",</span>
+  <span class="tc-muted">  hosting: "AWS",</span>
+  <span class="tc-accent">  seo: true,</span>
+  <span class="tc-accent">  performance: 99,</span>
+  <span class="tc-muted">  support: "24 Monate",</span>
+<span class="tc-default">};</span></code></pre>
+              <span class="hero__cursor"></span>
+              <div class="hero__terminal-corner"></div>
+            </div>
+            <div class="hero__badges">
+              <span class="hero__tech-badge">React</span>
+              <span class="hero__tech-badge">TypeScript</span>
+              <span class="hero__tech-badge">Next.js</span>
+              <span class="hero__tech-badge">Node.js</span>
+              <span class="hero__tech-badge">PostgreSQL</span>
+              <span class="hero__tech-badge">AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__fade" aria-hidden="true"></div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="leistungen" aria-labelledby="services-heading" class="services">
+        <div class="container">
+          <div class="services__header">
+            <span class="section-label">// Leistungen</span>
+            <h2 id="services-heading" class="section-heading">Was ich für Sie umsetze</h2>
+          </div>
+
+          <ul class="grid-divided services__grid">
+            <li class="service-card">
+              <span class="service-card__number" aria-hidden="true">01</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-globe"/></svg>
+              <h3 class="service-card__title">Unternehmenswebseiten</h3>
+              <p class="service-card__desc">
+                Professionelle Webauftritte, die Vertrauen schaffen. Von der Konzeption über das
+                Design bis zur Entwicklung — performant, barrierefrei und für Suchmaschinen optimiert.
+              </p>
+              <ul class="service-card__features" aria-label="Leistungsmerkmale">
+                <li>CMS-Integration</li>
+                <li>SEO-Optimierung</li>
+                <li>Performance Audit</li>
+                <li>DSGVO-konform</li>
+              </ul>
+            </li>
+
+            <li class="service-card">
+              <span class="service-card__number" aria-hidden="true">02</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-dashboard"/></svg>
+              <h3 class="service-card__title">Web-Applikationen</h3>
+              <p class="service-card__desc">
+                Maßgeschneiderte Software-Lösungen für Ihre spezifischen Geschäftsprozesse.
+                Von internen Tools bis zu kundenorientierten Plattformen mit hoher Skalierbarkeit.
+              </p>
+              <ul class="service-card__features" aria-label="Leistungsmerkmale">
+                <li>React / Next.js</li>
+                <li>Dashboards</li>
+                <li>Rollenbasierte Rechte</li>
+                <li>Echtzeit-Daten</li>
+              </ul>
+            </li>
+
+            <li class="service-card">
+              <span class="service-card__number" aria-hidden="true">03</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-puzzle"/></svg>
+              <h3 class="service-card__title">API &amp; Backend-Integration</h3>
+              <p class="service-card__desc">
+                Nahtlose Verbindung bestehender Systeme und Dienste. REST- und GraphQL-APIs,
+                Datenbank-Design und Cloud-Infrastruktur für robuste Anwendungen.
+              </p>
+              <ul class="service-card__features" aria-label="Leistungsmerkmale">
+                <li>REST / GraphQL</li>
+                <li>PostgreSQL / MySQL</li>
+                <li>AWS / Docker</li>
+                <li>CI/CD Pipelines</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PROCESS -->
+      <section id="arbeitsweise" aria-labelledby="process-heading" class="process">
+        <div class="container">
+          <div class="process__header">
+            <span class="section-label">// Arbeitsweise</span>
+            <h2 id="process-heading" class="section-heading">Vom Briefing zur fertigen Lösung</h2>
+          </div>
+
+          <ol class="process__steps" aria-label="Arbeitsprozess in vier Schritten">
+            <li class="process__step">
+              <span class="process__num" aria-hidden="true">01</span>
+              <h3 class="process__title">Analyse</h3>
+              <p class="process__desc">
+                Wir klären Ihre Ziele, Zielgruppe und technischen Anforderungen in einem
+                strukturierten Discovery-Workshop.
+              </p>
+            </li>
+            <li class="process__step">
+              <span class="process__num" aria-hidden="true">02</span>
+              <h3 class="process__title">Konzept</h3>
+              <p class="process__desc">
+                Architekturentwurf, Informationsstruktur und Wireframes — erst denken, dann bauen.
+              </p>
+            </li>
+            <li class="process__step">
+              <span class="process__num" aria-hidden="true">03</span>
+              <h3 class="process__title">Entwicklung</h3>
+              <p class="process__desc">
+                Agile Entwicklung mit regelmäßigen Reviews. Sie behalten jederzeit den
+                Überblick über den Fortschritt.
+              </p>
+            </li>
+            <li class="process__step">
+              <span class="process__num" aria-hidden="true">04</span>
+              <h3 class="process__title">Launch &amp; Support</h3>
+              <p class="process__desc">
+                Deployment, QA, Performance-Test. Danach stehe ich Ihnen für Wartung
+                und Weiterentwicklung zur Verfügung.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- PORTFOLIO -->
+      <section id="referenzen" aria-labelledby="portfolio-heading" class="portfolio">
+        <div class="container">
+          <div class="portfolio__header">
+            <span class="section-label">// Referenzen</span>
+            <div class="portfolio__header-row">
+              <h2 id="portfolio-heading" class="section-heading">Ausgewählte Projekte</h2>
+              <a href="#kontakt" class="portfolio__all-link">
+                Alle anfragen
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="portfolio__grid grid-divided">
+            <!-- Large card -->
+            <article class="portfolio-card portfolio-card--large">
+              <div class="portfolio-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop&auto=format"
+                  alt="Dashboard des Kundenportals für Logistik AG — Tracking-Übersicht mit Statusfilter"
+                  width="800" height="500"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">
+                  <span class="portfolio-card__category">Web-Applikation · <time datetime="2024">2024</time></span>
+                  <svg class="icon portfolio-card__arrow" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg>
+                </div>
+                <h3 class="portfolio-card__title">Kundenportal — Logistik AG</h3>
+                <p class="portfolio-card__desc">
+                  Internes Tracking- und Verwaltungsportal für 300+ Mitarbeiter.
+                  Rollenbasierte Rechteverwaltung, Echtzeit-Updates, PDF-Export.
+                </p>
+                <ul class="portfolio-card__tags" aria-label="Technologien">
+                  <li>React</li><li>Node.js</li><li>PostgreSQL</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Small cards -->
+            <article class="portfolio-card">
+              <div class="portfolio-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop&auto=format"
+                  alt="Unternehmenswebseite für Brandt Consulting — modernes Corporate Design"
+                  width="800" height="500"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">
+                  <span class="portfolio-card__category">Unternehmenswebseite · <time datetime="2024">2024</time></span>
+                  <svg class="icon portfolio-card__arrow" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg>
+                </div>
+                <h3 class="portfolio-card__title">Unternehmenswebseite — Brandt Consulting</h3>
+                <p class="portfolio-card__desc">
+                  Kompletter Neuauftritt mit Headless CMS, mehrsprachig, Core Web Vitals Score 98.
+                </p>
+                <ul class="portfolio-card__tags" aria-label="Technologien">
+                  <li>Next.js</li><li>Sanity CMS</li><li>i18n</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=500&fit=crop&auto=format"
+                  alt="B2B-Bestellplattform für MedTech GmbH — Produktkatalog mit ERP-Anbindung"
+                  width="800" height="500"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">
+                  <span class="portfolio-card__category">E-Commerce / API · <time datetime="2023">2023</time></span>
+                  <svg class="icon portfolio-card__arrow" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg>
+                </div>
+                <h3 class="portfolio-card__title">B2B-Bestellplattform — MedTech GmbH</h3>
+                <p class="portfolio-card__desc">
+                  Maßgeschneiderte Bestellplattform mit ERP-Anbindung und
+                  automatisierter Auftragsverarbeitung.
+                </p>
+                <ul class="portfolio-card__tags" aria-label="Technologien">
+                  <li>Next.js</li><li>GraphQL</li><li>AWS</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECH STACK -->
+      <section id="stack" aria-labelledby="stack-heading" class="tech-stack">
+        <div class="container">
+          <div class="tech-stack__header">
+            <span class="section-label">// Tech-Stack</span>
+            <h2 id="stack-heading" class="section-heading">Technologien &amp; Werkzeuge</h2>
+          </div>
+
+          <div class="grid-divided tech-stack__grid">
+            <div class="tech-stack__col">
+              <h3 class="tech-stack__cat">Frontend</h3>
+              <ul class="tech-stack__list" aria-label="Frontend-Technologien">
+                <li>React</li><li>Next.js</li><li>TypeScript</li>
+                <li>Tailwind CSS</li><li>Vite</li>
+              </ul>
+            </div>
+            <div class="tech-stack__col">
+              <h3 class="tech-stack__cat">Backend</h3>
+              <ul class="tech-stack__list" aria-label="Backend-Technologien">
+                <li>Node.js</li><li>Python</li><li>REST API</li>
+                <li>GraphQL</li><li>tRPC</li>
+              </ul>
+            </div>
+            <div class="tech-stack__col">
+              <h3 class="tech-stack__cat">Datenbank</h3>
+              <ul class="tech-stack__list" aria-label="Datenbank-Technologien">
+                <li>PostgreSQL</li><li>MySQL</li><li>Redis</li>
+                <li>Prisma ORM</li><li>Supabase</li>
+              </ul>
+            </div>
+            <div class="tech-stack__col">
+              <h3 class="tech-stack__cat">Cloud</h3>
+              <ul class="tech-stack__list" aria-label="Cloud-Technologien">
+                <li>AWS</li><li>Docker</li><li>GitHub Actions</li>
+                <li>Vercel</li><li>Nginx</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="ueber-mich" aria-labelledby="about-heading" class="about">
+        <div class="container">
+          <div class="about__grid">
+
+            <div class="about__left">
+              <span class="section-label">// Über mich</span>
+              <h2 id="about-heading" class="section-heading">
+                Entwickler mit Fokus auf das Wesentliche
+              </h2>
+              <figure class="about__photo-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=530&fit=crop&auto=format&q=80"
+                  alt="Timo Krömer, Freelance Webentwickler aus Hamburg"
+                  width="400" height="530"
+                  loading="lazy"
+                  decoding="async"
+                  class="about__photo"
+                />
+                <figcaption class="about__photo-caption">Timo Krömer · Hamburg</figcaption>
+              </figure>
+            </div>
+
+            <div class="about__right">
+              <p class="about__text">
+                Ich bin freiberuflicher Webentwickler mit über acht Jahren Erfahrung in der
+                Entwicklung digitaler Produkte für Unternehmen. Mein Schwerpunkt liegt auf der
+                Schnittstelle von technischer Exzellenz und unternehmerischem Mehrwert — ich
+                entwickle keine Features um ihrer selbst willen, sondern Lösungen, die messbar wirken.
+              </p>
+              <p class="about__text">
+                Ich arbeite direkt mit Inhabern, Geschäftsführern und Produktverantwortlichen
+                zusammen — ohne Agentur-Overhead, mit direkter Kommunikation und klaren Timelines.
+                Jedes Projekt begleite ich von der ersten Idee bis zum Go-live.
+              </p>
+
+              <dl class="grid-divided about__info-grid">
+                <div class="about__info-item">
+                  <dt>Standort</dt>
+                  <dd>Hamburg, DE</dd>
+                </div>
+                <div class="about__info-item">
+                  <dt>Verfügbar ab</dt>
+                  <dd>sofort</dd>
+                </div>
+                <div class="about__info-item">
+                  <dt>Sprachen</dt>
+                  <dd>DE / EN</dd>
+                </div>
+                <div class="about__info-item">
+                  <dt>Arbeitsweise</dt>
+                  <dd>Remote / vor Ort</dd>
+                </div>
+              </dl>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="kontakt" aria-labelledby="contact-heading" class="contact">
+        <div class="container">
+          <div class="contact__grid">
+
+            <div class="contact__info">
+              <span class="section-label">// Kontakt</span>
+              <h2 id="contact-heading" class="section-heading">
+                Ihr Projekt — mein nächstes Vorhaben
+              </h2>
+              <p class="contact__intro">
+                Schildern Sie mir kurz Ihr Vorhaben. Ich melde mich innerhalb von 24 Stunden
+                mit einer ersten Einschätzung — unverbindlich und kostenlos.
+              </p>
+
+              <dl class="contact__details">
+                <div class="contact__detail">
+                  <dt>E-Mail</dt>
+                  <dd><a href="mailto:hallo@timokroemer.dev">hallo@timokroemer.dev</a></dd>
+                </div>
+                <div class="contact__detail">
+                  <dt>Telefon</dt>
+                  <dd><a href="tel:+494012345678">+49 40 123 456 78</a></dd>
+                </div>
+                <div class="contact__detail">
+                  <dt>Verfügbarkeit</dt>
+                  <dd>Mo – Fr, 09:00 – 18:00 Uhr</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="contact__form-wrap">
+              <!-- Success state (hidden by default, shown via JS) -->
+              <div class="contact__success" role="status" aria-live="polite" hidden tabindex="-1">
+                <svg class="icon contact__success-icon" aria-hidden="true">
+                  <use href="#icon-check-circle"/>
+                </svg>
+                <h3 class="contact__success-title">Nachricht gesendet!</h3>
+                <p class="contact__success-text">
+                  Ich melde mich innerhalb von 24 Stunden bei Ihnen. Vielen Dank für Ihre Anfrage.
+                </p>
+              </div>
+
+              <p class="contact__required-note"><span aria-hidden="true">*</span> Pflichtfelder</p>
+              <!-- Contact form -->
+              <form class="contact__form" id="contact-form" novalidate>
+                <div class="contact__row">
+                  <div class="contact__field">
+                    <label for="contact-name">Name <span aria-hidden="true">*</span></label>
+                    <input
+                      type="text"
+                      id="contact-name"
+                      name="name"
+                      required
+                      autocomplete="name"
+                      placeholder="Max Mustermann"
+                    />
+                  </div>
+                  <div class="contact__field">
+                    <label for="contact-email">E-Mail <span aria-hidden="true">*</span></label>
+                    <input
+                      type="email"
+                      id="contact-email"
+                      name="email"
+                      required
+                      autocomplete="email"
+                      placeholder="max@beispiel.de"
+                    />
+                  </div>
+                </div>
+
+                <div class="contact__field">
+                  <label for="contact-type">Projekttyp</label>
+                  <select id="contact-type" name="type" autocomplete="off">
+                    <option value="">Bitte wählen…</option>
+                    <option value="web">Unternehmenswebseite</option>
+                    <option value="app">Web-Applikation</option>
+                    <option value="api">API / Backend</option>
+                    <option value="other">Sonstiges</option>
+                  </select>
+                </div>
+
+                <div class="contact__field">
+                  <label for="contact-message">Nachricht <span aria-hidden="true">*</span></label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    required
+                    rows="5"
+                    placeholder="Beschreiben Sie kurz Ihr Projekt und Ihre Anforderungen…"
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--primary contact__submit">
+                  Nachricht senden
+                  <svg class="icon" aria-hidden="true"><use href="#icon-send"/></svg>
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer__inner">
+
+        <div class="footer__brand">
+          <span class="footer__logo-badge" aria-hidden="true">TK</span>
+          <span class="footer__copyright">© 2026 Timo Krömer — Webentwicklung</span>
+        </div>
+
+        <nav class="footer__social" aria-label="Social Media">
+          <a href="https://github.com/" class="footer__social-link" aria-label="GitHub">
+            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
+          </a>
+          <a href="https://linkedin.com/" class="footer__social-link" aria-label="LinkedIn">
+            <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>
+          </a>
+          <a href="mailto:timokroemer@gmail.com" class="footer__social-link" aria-label="E-Mail">
+            <svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>
+          </a>
+        </nav>
+
+        <nav class="footer__legal" aria-label="Rechtliches">
+          <a href="/impressum" class="footer__legal-link">Impressum</a>
+          <a href="/datenschutz" class="footer__legal-link">Datenschutz</a>
+        </nav>
+
+      </div>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

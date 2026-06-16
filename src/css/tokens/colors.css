@@ -1,0 +1,26 @@
+@layer tokens {
+  :root {
+    /* Primitives */
+    --color-navy-950:  #07090F;
+    --color-navy-900:  #0D1221;
+    --color-navy-800:  #111827;
+    --color-teal-400:  #00BFA3;
+    --color-slate-200: #E2E8F5;
+    --color-slate-400: #94A3B8;
+    --color-slate-500: #64748B;
+    --color-white:     #ffffff;
+
+    /* Semantic aliases */
+    --color-bg:            var(--color-navy-950);
+    --color-bg-surface:    var(--color-navy-900);
+    --color-bg-subtle:     var(--color-navy-800);
+    --color-accent:        var(--color-teal-400);
+    --color-accent-fg:     var(--color-navy-950);
+    --color-text:          var(--color-slate-200);
+    --color-text-muted:    var(--color-slate-500);
+    --color-text-subtle:   var(--color-slate-400);
+    --color-border:        rgba(255, 255, 255, 0.07);
+    --color-border-accent: rgba(0, 191, 163, 0.3);
+    --color-border-focus:  rgba(0, 191, 163, 0.5);
+  }
+}

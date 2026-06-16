@@ -1,0 +1,205 @@
+@layer components {
+  /* ── Base ── */
+  .nav {
+    position: fixed;
+    inset-block-start: 0;
+    inset-inline: 0;
+    z-index: 100;
+    background: transparent;
+    border-bottom: 1px solid transparent;
+
+    /* Scroll-driven background — no JS */
+    animation: nav-scroll linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 80px;
+  }
+
+  /* Fallback for browsers without scroll-timeline (uses JS class instead) */
+  @supports not (animation-timeline: scroll()) {
+    .nav { transition: background var(--duration-slow) var(--ease-out), border-color var(--duration-slow) var(--ease-out); }
+    .nav.is-scrolled {
+      background: rgba(7, 9, 15, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom-color: var(--color-border);
+    }
+  }
+
+  @keyframes nav-scroll {
+    to {
+      background: rgba(7, 9, 15, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom-color: var(--color-border);
+    }
+  }
+
+  /* ── Inner layout ── */
+  .nav__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--space-16);
+  }
+
+  /* ── Logo ── */
+  .nav__logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    text-decoration: none;
+  }
+
+  .nav__logo-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    background: var(--color-accent);
+    color: var(--color-accent-fg);
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+  }
+
+  .nav__logo-name {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: var(--text-base);
+    color: var(--color-text);
+    letter-spacing: 0.01em;
+  }
+
+  /* ── Desktop links ── */
+  .nav__desktop {
+    display: none;
+    align-items: center;
+    gap: var(--space-8);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  @media (min-width: 768px) {
+    .nav__desktop { display: flex; }
+  }
+
+  .nav__link {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    font-weight: 400;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    transition: color var(--duration-base) var(--ease-out);
+  }
+
+  .nav__link:hover,
+  .nav__link[aria-current="true"] {
+    color: var(--color-text);
+  }
+
+  .nav__cta {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    font-weight: 500;
+    color: var(--color-accent-fg);
+    background: var(--color-accent);
+    padding: var(--space-2) var(--space-5);
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    transition: opacity var(--duration-base) var(--ease-out);
+  }
+
+  .nav__cta:hover { opacity: 0.8; }
+
+  .nav__cta:focus-visible,
+  .nav__mobile-cta:focus-visible {
+    outline-color: var(--color-text);
+  }
+
+  /* ── Mobile details/summary ── */
+  .nav__mobile {
+    display: block;
+  }
+
+  @media (min-width: 768px) {
+    .nav__mobile { display: none; }
+  }
+
+  .nav__hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    color: var(--color-text);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  /* Remove default triangle marker */
+  .nav__hamburger::-webkit-details-marker { display: none; }
+  .nav__hamburger::marker { display: none; }
+
+  .nav__mobile-panel {
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    background: rgba(7, 9, 15, 0.97);
+    border-top: 1px solid var(--color-border);
+    padding: var(--space-4) var(--space-6) var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .nav__mobile-link {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    color: var(--color-text);
+    font-weight: 400;
+    text-decoration: none;
+  }
+
+  .nav__mobile-cta {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    font-weight: 500;
+    color: var(--color-accent-fg);
+    background: var(--color-accent);
+    padding: var(--space-3) var(--space-5);
+    text-align: center;
+    text-decoration: none;
+  }
+
+  /* Shared button styles used across sections */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: var(--text-base);
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    padding: 0.875rem var(--space-8);
+    transition: opacity var(--duration-base) var(--ease-out);
+    cursor: pointer;
+    border: none;
+  }
+
+  .btn--primary {
+    background: var(--color-accent);
+    color: var(--color-accent-fg);
+  }
+
+  .btn--primary:hover { opacity: 0.8; }
+
+  .btn--ghost {
+    background: transparent;
+    color: var(--color-text);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .btn--ghost:hover { border-color: rgba(255, 255, 255, 0.3); }
+}

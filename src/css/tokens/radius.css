@@ -1,0 +1,8 @@
+@layer tokens {
+  :root {
+    --radius-none: 0;
+    --radius-sm:   0.125rem;
+    --radius-md:   0.25rem;
+    --radius-full: 9999px;
+  }
+}

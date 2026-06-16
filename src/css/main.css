@@ -1,0 +1,21 @@
+/* Declare layer order — first declaration wins */
+@layer tokens, reset, base, components, utilities;
+
+/* Tokens */
+@import './tokens/index.css';
+
+/* Foundation */
+@import './reset.css';
+@import './base.css';
+@import './utilities.css';
+
+/* Components */
+@import './components/nav.css';
+@import './components/hero.css';
+@import './components/services.css';
+@import './components/process.css';
+@import './components/portfolio.css';
+@import './components/tech-stack.css';
+@import './components/about.css';
+@import './components/contact.css';
+@import './components/footer.css';
