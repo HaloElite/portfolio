@@ -8,7 +8,9 @@
     contain-intrinsic-size: auto 400px;
   }
 
-  .process__header { margin-bottom: var(--space-14); }
+  .process__header {
+    margin-bottom: var(--space-14);
+  }
 
   .process__steps {
     display: grid;
@@ -19,11 +21,15 @@
   }
 
   @media (min-width: 768px) {
-    .process__steps { grid-template-columns: repeat(2, 1fr); }
+    .process__steps {
+      grid-template-columns: repeat(2, 1fr);
+    }
   }
 
   @media (min-width: 1024px) {
-    .process__steps { grid-template-columns: repeat(4, 1fr); }
+    .process__steps {
+      grid-template-columns: repeat(4, 1fr);
+    }
   }
 
   .process__step {
@@ -33,24 +39,34 @@
   }
 
   /* Remove right border on last item and on wrapping items */
-  .process__step:last-child { border-right: none; }
+  .process__step:last-child {
+    border-right: none;
+  }
 
   @media (min-width: 768px) {
-    .process__step:nth-child(2n) { border-right: none; }
-    .process__step:nth-child(2n+1):not(:nth-last-child(-n+2)) {
+    .process__step:nth-child(2n) {
+      border-right: none;
+    }
+    .process__step:nth-child(2n + 1):not(:nth-last-child(-n + 2)) {
       border-bottom: 1px solid var(--color-border);
     }
   }
 
   @media (min-width: 1024px) {
-    .process__step:nth-child(2n)   { border-right: 1px solid var(--color-border); }
-    .process__step:nth-child(4n)   { border-right: none; }
-    .process__step                 { border-bottom: none; }
+    .process__step:nth-child(2n) {
+      border-right: 1px solid var(--color-border);
+    }
+    .process__step:nth-child(4n) {
+      border-right: none;
+    }
+    .process__step {
+      border-bottom: none;
+    }
   }
 
   /* Connector dot at border midpoint (desktop) */
   .process__step:not(:last-child)::after {
-    content: '';
+    content: "";
     display: none;
     position: absolute;
     top: calc(3.25rem);
@@ -61,7 +77,9 @@
   }
 
   @media (min-width: 1024px) {
-    .process__step:not(:last-child)::after { display: block; }
+    .process__step:not(:last-child)::after {
+      display: block;
+    }
   }
 
   .process__num {
@@ -69,7 +87,7 @@
     font-family: var(--font-display);
     font-weight: 700;
     font-size: 3.5rem;
-    color: rgba(0,191,163,0.12);
+    color: rgba(0, 191, 163, 0.12);
     line-height: 1;
     margin-bottom: var(--space-3);
   }
